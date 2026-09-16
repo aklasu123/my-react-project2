@@ -1,3 +1,24 @@
+# React To-Do List Application
+
+A dynamic task management application built with React to practice component-based architecture and state management.
+
+## Features
+- Add new tasks
+- Mark tasks as complete
+- Delete tasks
+- Dynamic rendering using React State
+
+## Technologies Used
+- React
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+## How to Run
+1. Clone the repository
+2. Run `npm install`
+3. Run `npm start`
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
